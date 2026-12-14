@@ -79,15 +79,15 @@ def newplot(title='Fedbatch cultivation', plotType='TimeSeries'):
 
       # List of commands to be executed by simu() after a simulation  
       diagrams.clear()
-      diagrams.append("ax[0].plot(t,sim_res['bioreactor.c[2]'],color='b',linestyle=linetype)")
-      diagrams.append("ax[1].plot(t,sim_res['bioreactor.c[3]'],color='b',linestyle=linetype)")
+      diagrams.append("ax[0].plot(t,sim_res['Fedbatch.bioreactor.c[2]'],color='b',linestyle=linetype)")
+      diagrams.append("ax[1].plot(t,sim_res['Fedbatch.bioreactor.c[3]'],color='b',linestyle=linetype)")
       diagrams.append("ax[2].plot(t,sim_res['DO_sensor.out'],color='b',linestyle=linetype)")
       diagrams.append("ax[2].plot(t,sim_res['DO_setpoint.out'],color='r',linestyle=':')")
-      diagrams.append("ax[3].plot(t,sim_res['bioreactor.c[1]'],color='b',linestyle=linetype)")
-      diagrams.append("ax[4].plot(t,sim_res['bioreactor.culture.q[1]'],color='b',linestyle=linetype)")
-      diagrams.append("ax[5].step(t,sim_res['bioreactor.N'],color='b',linestyle=linetype)")
-      diagrams.append("ax[6].plot(t,sim_res['bioreactor.inlet[1].F'],color='b',linestyle=linetype)")
-      diagrams.append("ax[7].plot(t,sim_res['bioreactor.V'],color='b',linestyle=linetype)")      
+      diagrams.append("ax[3].plot(t,sim_res['Fedbatch.bioreactor.c[1]'],color='b',linestyle=linetype)")
+      diagrams.append("ax[4].plot(t,sim_res['Fedbatch.bioreactor.culture.q[1]'],color='b',linestyle=linetype)")
+      diagrams.append("ax[5].step(t,sim_res['Fedbatch.bioreactor.N'],color='b',linestyle=linetype)")
+      diagrams.append("ax[6].plot(t,sim_res['Fedbatch.bioreactor.inlet[1].F'],color='b',linestyle=linetype)")
+      diagrams.append("ax[7].plot(t,sim_res['Fedbatch.bioreactor.V'],color='b',linestyle=linetype)")      
       
 
    elif plotType in ['TimeSeriesExtended','Extended']:
