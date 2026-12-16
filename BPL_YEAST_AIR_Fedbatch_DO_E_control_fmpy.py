@@ -70,8 +70,7 @@ else:
 # Simulation time
 simulationTime = 20.0
 
-# Options
-options = []
+# Options - see above
 
 # Dictionary of time discrete states
 time_discrete_states = {} 
