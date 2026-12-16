@@ -1,2 +1,9 @@
 # BPL_YEAST_AIR_Fedbatch_control
 
+You start up the notebook in Colab by pressing here
+[start BPL notebook](https://colab.research.google.com/github/janpeter19/BPL_YEAST_AIR_Fedbatch_control/blob/main/BPL_YEAST_AIR_Fedbatch_DO_E_control_explore_colab.ipynb)
+or alternatively 
+[start BPL notebook with FMPy](https://colab.research.google.com/github/janpeter19/BPL_YEAST_AIR_Fedbatch_control/blob/main/BPL_YEAST_AIR_Fedbatch_DO_E_control_explore_fmpy_colab.ipynb)
+or (experimentally)
+[start BPL notebook with OMSimulator](https://colab.research.google.com/github/janpeter19/BPL_YEAST_AIR_Fedbatch/blob/main/BPL_YEAST_AIR_Fedbatch_oms_colab.ipynb).
+Then you in the menu choose Runtime/Run all. 
