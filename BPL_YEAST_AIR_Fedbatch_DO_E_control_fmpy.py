@@ -186,6 +186,7 @@ parLocation['N_high'] = 'N_high.value'
 
 # Extended list of parameters and variables only for describe and not change
 keyVariables = []
+keyVariables.append(parLocation['DO_setpoint'])
 parLocation['mu'] = 'bioreactor.culture.mu'; keyVariables.append(parLocation['mu'])
 parLocation['Kla_O2'] = 'bioreactor.gas_liquid_transfer.Kla_O2'; keyVariables.append(parLocation['Kla_O2'])
 parLocation['Kla_CO2'] = 'bioreactor.gas_liquid_transfer.Kla_CO2'; keyVariables.append(parLocation['Kla_CO2'])
