@@ -48,6 +48,15 @@ elif platform.system() == 'Linux':
         print('There is no FMU for this platform')
 
 
+# Provide various opts-profiles
+if flag_type in ['CS', 'cs']:
+    options = {'NCP': 500}
+elif flag_type in ['ME', 'me']:
+    options = {'NCP': 500}
+else:    
+    print('There is no FMU for this platform')
+
+
 # Provide various MSL and BPL versions
 if flag_vendor in ['OM', 'om']:
     MSL_usage = '4.1.0 - used components: RealInput, RealOutput, LimPID-components' 
