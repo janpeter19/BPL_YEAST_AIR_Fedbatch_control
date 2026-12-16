@@ -39,7 +39,7 @@ elif platform.system() == 'Linux':
     if flag_vendor in ['OM','om']:
         print('Linux - run FMU pre-compiled OpenModelica') 
         if flag_type in ['CS','cs']:         
-            fmu_model ='BPL_YEAST_AIR_Fedbatch_DOcontrol_linux_om_cs.fmu'   
+            fmu_model ='Fedbatch_DO_E_control_linux_om_cs.fmu'   
             model = read_model_description(fmu_model)  
         if flag_type in ['ME','me']:         
             fmu_model ='Fedbatch_DO_E_control_linux_om_me.fmu'  
